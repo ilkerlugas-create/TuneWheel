@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: ipodmod
+Specification-Vendor: you
+Specification-Version: 1
+Implementation-Title: ipodmod
+Implementation-Version: 0.1.0
+Implementation-Vendor: you
+Created-By: 17.0.21.1 (Eclipse Adoptium)
+

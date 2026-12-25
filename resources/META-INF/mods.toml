@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="ipodmod"
+version="0.1.0"
+displayName="TuneWheel"
+authors="ItsIlker"
+logoFile="logo.png"
+credits='''3D model: 'Ipod classic (Cycles, 3D)' by naf3D (naf3d.itch.io/ipod-classic)
+Placeholder screen art: @manans_recyclebin
+'Pink Flowers' background: stock clip from Mixkit
+Menu music from Pixabay: Classic Sadness (PHJpianoSolos), Organic Flow (AberrantRealities), Nordic Ambient Background Music (VikingMusic), Summer Tropical Vocal Pop (Sound4Stock), Dancefloor Romance (Alex_Vlas), Metal (JonasBlakewood), Sad Violin Music (BFCMUSIC), Latin America and No Copyright Music (Sub_Clair), Classical Piano (andriih), Jingle Bells (ScottishPerson)
+MP3 playback: JLayer (JavaZOOM, LGPL)
+Videos can be prepared with your own FFmpeg (ffmpeg.org)'''
+description='''A music player inspired by the classic iPod: Spotify and Apple Music with your own account (Windows), your own songs (.mp3, .m4a, .flac, .wav, .ogg) with album art, synced lyrics, plus your videos, photos and podcasts, all on its click-wheel screen. iPod and Apple Music are trademarks of Apple Inc., Spotify is a trademark of Spotify AB. This mod is not affiliated with or endorsed by Apple or Spotify.'''
+
+[[dependencies.ipodmod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.ipodmod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
