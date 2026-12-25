@@ -1,0 +1,12 @@
+{
+  "track": {
+    "sounds": [
+      { "name": "ipodmod:silence", "stream": true }
+    ]
+  },
+  "sfx": {
+    "sounds": [
+      { "name": "ipodmod:silence", "stream": true }
+    ]
+  }
+}
