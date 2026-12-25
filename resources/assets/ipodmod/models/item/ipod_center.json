@@ -1,0 +1,2 @@
+{ "loader": "forge:obj", "model": "ipodmod:models/item/ipod.obj", "flip_v": true, "automatic_culling": false, "shade_quads": true, "emissive_ambient": false,
+  "visibility": { "ipod_ipod": false, "art_art": false, "ipod_menu_button": false } }
