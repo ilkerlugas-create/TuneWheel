@@ -1,0 +1,16 @@
+{
+  "tracks": [
+    {"file": "classic_sadness.mp3", "gain": 4.023},
+    {"file": "dancefloor.mp3", "gain": 0.946},
+    {"file": "jingle_bells.mp3", "gain": 2.116},
+    {"file": "latin_america.mp3", "gain": 0.762},
+    {"file": "metal.mp3", "gain": 0.515},
+    {"file": "nordic.mp3", "gain": 1.062},
+    {"file": "organic_flow.mp3", "gain": 0.553},
+    {"file": "piano.mp3", "gain": 0.998},
+    {"file": "sad_violin.mp3", "gain": 0.835},
+    {"file": "sub_clair_1.mp3", "gain": 0.588},
+    {"file": "sub_clair_2.mp3", "gain": 0.619},
+    {"file": "tropical_pop.mp3", "gain": 0.505}
+  ]
+}
